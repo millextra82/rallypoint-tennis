@@ -241,10 +241,12 @@ body {
   border-radius: 14px;
   overflow: hidden;
   text-align: left;
+  min-width: 0;
 }
 
 .real-screenshot {
   width: 100%;
+  max-width: 100%;
   height: auto;
   display: block;
 }
@@ -258,6 +260,8 @@ body {
 /* COMPACT IPAD FRAME INSIDE ECOSYSTEM CARD */
 .ipad-bezel.compact {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 10px;
   border-radius: 18px;
   box-shadow: 0 14px 28px -8px rgba(15, 23, 42, 0.16);
@@ -368,6 +372,7 @@ body {
   padding: 32px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .role-pill {
@@ -407,6 +412,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  min-width: 0;
   min-height: 394px;
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
@@ -416,10 +423,11 @@ body {
 }
 
 .combo-device-shot {
-  max-height: 360px;
   width: auto;
   max-width: 100%;
+  max-height: 360px;
   height: auto;
+  object-fit: contain;
   display: block;
 }
 
@@ -473,6 +481,7 @@ body {
   border: 1px solid #334155;
   border-radius: var(--radius-lg);
   padding: 28px;
+  min-width: 0;
 }
 
 .step-badge {
@@ -524,6 +533,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  min-width: 0;
 }
 
 .beta-box.featured {
@@ -607,8 +617,17 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .app-card {
+    padding: 22px 18px;
+  }
+
   .devices-duo {
     min-height: auto;
+    padding: 12px;
+  }
+
+  .combo-device-shot {
+    max-height: 300px;
   }
 
   .footer-contact,
