@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RallyPoint Tennis — Apple Watch &amp; iPhone Tennis Scoring &amp; Match Analytics</title>
+  <meta
+    name="description"
+    content="Keep score effortlessly from your Apple Watch or iPhone during USTA league, club, and practice matches. Track live stats, calories, and export 1-page Box Score PDFs."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- STICKY TOP NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="club.html" class="brand-link" aria-label="RallyPoint Tennis Club Home">
+        <img src="assets/logo-rallypoint.svg" alt="RallyPoint Tennis" class="brand-logo" />
+      </a>
+      <nav class="main-nav">
+        <a href="#features">Features</a>
+        <a href="#watch-guide">Watch Gestures</a>
+        <a href="#beta">Join Beta</a>
+        <a href="index.html">For High School Coaches</a>
+      </nav>
+      <a href="#beta" class="btn btn-primary btn-nav">Get Beta Access</a>
+    </div>
+  </header>
+
+  <!-- CENTERED CLUB & PLAYER HERO -->
+  <section class="hero">
+    <div class="container hero-centered">
+      <div class="eyebrow-badge blue">
+        <span class="dot"></span>
+        Free Player &amp; Club Beta • iPhone &amp; Apple Watch
+      </div>
+
+      <h1>Never Lose Track of the Score<br />From Your Wrist</h1>
+
+      <p class="hero-subtitle">
+        Built for USTA league play, club ladder matches, and practice sets. Tap your Apple Watch
+        between points, track live serve and error stats, and share a 1-page pro-style Box Score PDF.
+      </p>
+
+      <div class="cta-row">
+        <a
+          href="https://testflight.apple.com/join/X4wUzd31"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-lg"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="7" y="2" width="10" height="20" rx="2" />
+            <line x1="12" y1="18" x2="12.01" y2="18" />
+          </svg>
+          Join RallyPoint Tennis on TestFlight
+        </a>
+
+        <a href="#watch-guide" class="btn btn-secondary btn-lg">
+          See How Watch Scoring Works
+        </a>
+      </div>
+
+      <p class="micro-note">
+        No account login required • Works with your iPhone in your bag or standalone on Apple Watch
+      </p>
+
+      <!-- HERO HARDWARE SHOWCASE (REUSES EXISTING COMPOSITE PNG) -->
+      <div class="club-hero-showcase">
+        <img
+          src="assets/iphone-watch-scoring.png"
+          alt="RallyPoint Tennis live match score synced between iPhone and Apple Watch"
+          class="club-hero-device-img"
+        />
+        <p class="caption-text">
+          Real-time two-way sync between Apple Watch and iPhone — even when your phone screen is locked courtside.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY METRICS STRIP -->
+  <section class="metrics-strip">
+    <div class="container metrics-grid">
+      <div class="metric-item">
+        <strong>1-Tap Wrist Scoring</strong>
+        <span>Points, Aces, Faults &amp; Undo right on Apple Watch</span>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric-item">
+        <strong>Pro Match Stats</strong>
+        <span>1st Serve %, Winners, Unforced Errors &amp; Dominance Ratio</span>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric-item">
+        <strong>1-Page PDF Reports</strong>
+        <span>Shareable Box Score &amp; momentum chart after every match</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE SHOWCASE WITH PLACEHOLDERS FOR ADDITIONAL SCREENSHOTS -->
+  <section id="features" class="ecosystem-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-tag">ON-COURT &amp; POST-MATCH TOOLS</span>
+        <h2>Simple Enough for Casual Sets, Deep Enough for League Play</h2>
+        <p>Keep basic game score in seconds—or tag shot outcomes for full match analytics.</p>
+      </div>
+
+      <div class="apps-grid">
+        <!-- LEFT CARD: APPLE WATCH LIVE STATS & SHOT TAGGING -->
+        <div class="app-card">
+          <div class="app-card-header">
+            <span class="role-pill blue">APPLE WATCH COMPANION</span>
+            <h3>Wrist Controls, Live Stats &amp; Fitness</h3>
+            <p class="app-desc">
+              Swipe left or right on your Watch mid-match to check live serve percentages,
+              heart rate, and active calories without walking back to the bench.
+            </p>
+          </div>
+
+          <div class="devices-duo">
+            <!-- TODO: Replace this placeholder block with your real Watch stats/shot-classifier image:
+            <img
+              src="assets/watch-stats-classifier.png"
+              alt="RallyPoint Apple Watch live stats and shot outcome menu"
+              class="combo-device-shot"
+            />
+            -->
+            <div class="placeholder-frame">
+              <div class="placeholder-badge">SCREENSHOT PLACEHOLDER</div>
+              <strong>assets/watch-stats-classifier.png</strong>
+              <span>
+                Capture 2 Watch screens side-by-side in bezels:<br />
+                1) Page 1 Live Stats (BPM, Calories, 1st Serve %)<br />
+                2) Long-press Shot Menu (Winner / Unforced Error)
+              </span>
+            </div>
+          </div>
+
+          <ul class="check-list">
+            <li>
+              <svg class="check-icon blue" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Singles &amp; Doubles Ready:</strong> Tracks individual server rotation across
+                all four doubles players and displays who is serving next.
+              </div>
+            </li>
+            <li>
+              <svg class="check-icon blue" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Apple Health Tennis Workout:</strong> Automatically logs heart rate and active
+                calories while you score, pausing when your match pauses.
+              </div>
+            </li>
+            <li>
+              <svg class="check-icon blue" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Pocket-Safe Sync:</strong> Lock your iPhone and leave it in your bag—every
+                Watch tap stays synced and keeps the match clock accurate.
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RIGHT CARD: POST-MATCH ANALYTICS & 1-PAGE PDF REPORT -->
+        <div class="app-card">
+          <div class="app-card-header">
+            <span class="role-pill green">POST-MATCH SUMMARY • iPHONE</span>
+            <h3>Official Box Score &amp; PDF Export</h3>
+            <p class="app-desc">
+              Review your match breakdown right on the court or text a clean 1-page PDF report
+              to your doubles partner, hitting partner, or teaching pro.
+            </p>
+          </div>
+
+          <div class="devices-duo">
+            <!-- TODO: Replace this placeholder block with your real iPhone Match Stats or PDF Report image:
+            <img
+              src="assets/iphone-match-report.png"
+              alt="RallyPoint iPhone Match Statistics and 1-page Box Score PDF"
+              class="combo-device-shot"
+            />
+            -->
+            <div class="placeholder-frame">
+              <div class="placeholder-badge green">SCREENSHOT PLACEHOLDER</div>
+              <strong>assets/iphone-match-report.png</strong>
+              <span>
+                Capture iPhone Match Stats modal or exported 1-page PDF:<br />
+                Dominance Ratio, Serve Efficiency, Shot Donut Charts &amp; Momentum Graph
+              </span>
+            </div>
+          </div>
+
+          <ul class="check-list">
+            <li>
+              <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Custom Match Formats:</strong> Supports Best-of-3 sets, 8-game pro sets,
+                No-Ad scoring, and 10-point match tiebreaks.
+              </div>
+            </li>
+            <li>
+              <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Sabermetric Insights:</strong> See Dominance Ratio, break point conversion,
+                and automated coaching takeaways after every match.
+              </div>
+            </li>
+            <li>
+              <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <div>
+                <strong>Full Match History:</strong> Every completed match is saved locally on your
+                iPhone with duration, set scores, and one-tap PDF sharing.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK CONTRAST SECTION: APPLE WATCH GESTURE CHEAT SHEET -->
+  <section id="watch-guide" class="dark-guide-section">
+    <div class="container">
+      <div class="section-heading light">
+        <span class="section-tag dark">APPLE WATCH CHEAT SHEET</span>
+        <h2>Score Without Slowing Down Changeovers</h2>
+        <p>Designed to take less than two seconds between points.</p>
+      </div>
+
+      <div class="dark-cards-grid">
+        <div class="dark-card">
+          <div class="step-badge">GESTURE 01 • QUICK TAP</div>
+          <h3>Award Points &amp; Undo</h3>
+          <ol class="dark-steps">
+            <li><strong>Tap Player Tile:</strong> Tap the left or right player (or doubles partner) who won the point.</li>
+            <li><strong>Instant Undo:</strong> Tap <strong>Undo</strong> at the top of the Watch screen to step back through points, games, or server swaps.</li>
+            <li><strong>Auto Court Sides:</strong> Side changes and tiebreak serve rotations update automatically.</li>
+          </ol>
+        </div>
+
+        <div class="dark-card">
+          <div class="step-badge">GESTURE 02 • SWIPE UP OR DOWN</div>
+          <h3>Log Aces &amp; Service Faults</h3>
+          <ol class="dark-steps">
+            <li><strong>Swipe Up:</strong> Instantly awards an <strong>Ace</strong> to the active server.</li>
+            <li><strong>Swipe Down:</strong> Marks a <strong>1st Serve Fault</strong> (showing an orange <strong>F</strong> badge); a second swipe down logs a <strong>Double Fault</strong>.</li>
+            <li>Builds accurate 1st &amp; 2nd serve percentages automatically.</li>
+          </ol>
+        </div>
+
+        <div class="dark-card">
+          <div class="step-badge">GESTURE 03 • LONG PRESS</div>
+          <h3>Tag Winners &amp; Errors</h3>
+          <ol class="dark-steps">
+            <li><strong>Press &amp; Hold a Player:</strong> Opens the quick shot-outcome menu on your wrist.</li>
+            <li>Select <strong>Winner</strong>, <strong>Unforced Error</strong>, or <strong>Forced Error</strong> in one tap.</li>
+            <li>Populates your post-match shot donut charts and Winner-to-UE ratio.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTFLIGHT BETA ONBOARDING -->
+  <section id="beta" class="beta-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-tag">JOIN THE FREE BETA</span>
+        <h2>Install RallyPoint Tennis via TestFlight</h2>
+        <p>First download Apple's free <strong>TestFlight</strong> app from the App Store, then tap below on your iPhone.</p>
+      </div>
+
+      <div class="beta-single">
+        <div class="beta-box featured">
+          <span class="role-pill blue">iPHONE &amp; APPLE WATCH • FREE BETA</span>
+          <h3>RallyPoint Tennis</h3>
+          <p>
+            Includes both the iPhone app and the companion Apple Watch app. Ready for USTA league
+            matches, club ladders, and practice sets.
+          </p>
+          <a
+            href="https://testflight.apple.com/join/X4wUzd31"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-full"
+          >
+            Install RallyPoint Tennis on TestFlight →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-rallypoint.svg" alt="RallyPoint Tennis" class="footer-logo" />
+        <p>Built in Middle Georgia for club players, league competitors, and high school teams.</p>
+      </div>
+
+      <div class="footer-contact">
+        <strong>Questions or feedback from the courts?</strong>
+        <div class="contact-links">
+          <a href="mailto:contactrallypointtennis@gmail.com">contactrallypointtennis@gmail.com</a>
+          <span>•</span>
+          <a href="tel:+14782541508">(478) 254-1508</a>
+          <span>•</span>
+          <a href="index.html">Coach &amp; Team Hub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

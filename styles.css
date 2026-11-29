@@ -1,3 +1,4 @@
+/* Unified Stylesheet for RallyPoint Tennis (index.html & club.html) */
 :root {
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
@@ -67,14 +68,14 @@ body {
 
 .main-nav {
   display: flex;
-  gap: 28px;
+  gap: 24px;
 }
 
 .main-nav a {
   text-decoration: none;
   color: var(--text-secondary);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   transition: color 0.15s ease;
 }
 
@@ -180,6 +181,15 @@ body {
   background: var(--court-green);
 }
 
+.eyebrow-badge.blue {
+  background: var(--court-blue-soft);
+  color: var(--court-blue);
+}
+
+.eyebrow-badge.blue .dot {
+  background: var(--court-blue);
+}
+
 .hero h1 {
   font-size: 3.2rem;
   line-height: 1.1;
@@ -208,6 +218,25 @@ body {
   font-size: 0.86rem;
   color: var(--text-secondary);
   margin-bottom: 48px;
+}
+
+/* CLUB HERO DEVICE SHOWCASE */
+.club-hero-showcase {
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 28px 24px 22px;
+}
+
+.club-hero-device-img {
+  width: auto;
+  max-width: 100%;
+  max-height: 460px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
 }
 
 /* IPAD LANDSCAPE HARDWARE FRAME */
@@ -351,7 +380,7 @@ body {
   color: var(--text-light-muted);
 }
 
-/* ECOSYSTEM CARDS */
+/* ECOSYSTEM & FEATURE CARDS */
 .ecosystem-section {
   padding: 80px 0;
   background: var(--bg-surface);
@@ -431,6 +460,49 @@ body {
   display: block;
 }
 
+/* SCREENSHOT PLACEHOLDER BOX (FOR CLUB.HTML ASSETS TO BE CAPTURED) */
+.placeholder-frame {
+  width: 100%;
+  min-height: 320px;
+  border: 2px dashed #94a3b8;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.placeholder-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: var(--court-blue-soft);
+  color: var(--court-blue);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.placeholder-badge.green {
+  background: var(--court-green-soft);
+  color: var(--court-green-dark);
+}
+
+.placeholder-frame strong {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.placeholder-frame span {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
 /* CHECK LIST */
 .check-list {
   list-style: none;
@@ -461,6 +533,16 @@ body {
 
 .check-list strong {
   color: var(--text-primary);
+}
+
+.inline-text-link {
+  color: var(--court-blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.inline-text-link:hover {
+  text-decoration: underline;
 }
 
 /* DARK CONTRAST GUIDE SECTION */
@@ -522,6 +604,11 @@ body {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
   max-width: 880px;
+  margin: 0 auto;
+}
+
+.beta-single {
+  max-width: 520px;
   margin: 0 auto;
 }
 
@@ -626,8 +713,20 @@ body {
     padding: 12px;
   }
 
+  .placeholder-frame {
+    min-height: 240px;
+  }
+
   .combo-device-shot {
     max-height: 300px;
+  }
+
+  .club-hero-showcase {
+    padding: 20px 16px 18px;
+  }
+
+  .club-hero-device-img {
+    max-height: 380px;
   }
 
   .footer-contact,
